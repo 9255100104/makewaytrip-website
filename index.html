@@ -223,7 +223,15 @@
       </div>
     </div>
   </div>  <!-- Featured Stays -->
-  <section class="container" id="stays">
+  <section class="container" id="stays">    function sendHotelEnquiry() {
+      var city = document.getElementById('hotelCity').value || 'Not specified';
+      var cin = document.getElementById('hotelCheckIn').value || 'Flexible';
+      var cout = document.getElementById('hotelCheckOut').value || 'Flexible';
+      var guests = document.getElementById('hotelGuests').value;
+      var msg = "Hi Makeway Trip, I need B2B Hotel Rate:%0ACity/Hotel: " + city + "%0ACheck-in: " + cin + "%0ACheck-out: " + cout + "%0AGuests: " + guests;
+      window.open("https://wa.me" + msg, "_blank");
+    }
+
     <div class="section-head"><div class="sub">STAY SOMEWHERE SPECIAL</div><h2>Featured Stays</h2><p>Choose a stay that makes the journey as memorable as the destination.</p></div>
     <div class="grid">
       <div class="card">
