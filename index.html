@@ -65,7 +65,25 @@
     .footer-links a { color: #38bdf8; margin: 0 0.6rem; }
   </style>
 </head>
-<body>
+<body>  <!-- Full-Screen Image Zoom Modal -->
+  <div id="imgZoomModal" onclick="this.style.display='none'" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:9999; align-items:center; justify-content:center; padding:1rem;">
+    <button onclick="document.getElementById('imgZoomModal').style.display='none'" style="position:absolute; top:1.2rem; right:1.2rem; background:#fff; color:#0f172a; border:none; border-radius:50%; width:38px; height:38px; font-size:1.2rem; font-weight:900; cursor:pointer;">&#10005;</button>
+    <img id="zoomedImg" src="" alt="Zoomed View" style="max-width:95%; max-height:88vh; border-radius:10px; object-fit:contain; box-shadow:0 10px 30px rgba(0,0,0,0.5);" />
+  </div>
+
+  <script>
+    function openZoom(src) {
+      document.getElementById('zoomedImg').src = src;
+      document.getElementById('imgZoomModal').style.display = 'flex';
+    }
+    document.querySelectorAll('.card > img, .thumbs img').forEach(function(img) {
+      img.style.cursor = 'zoom-in';
+      img.onclick = function() {
+        openZoom(this.src);
+      };
+    });
+  </script>
+
   <header>
     <a href="#" class="brand">MAKEWAY TRIP <span>FLIGHTS &middot; STAYS &middot; TOURS</span></a>
     <nav>
