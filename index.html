@@ -236,7 +236,40 @@
   <section class="container" id="flights" style="padding-top:1rem;">
     <div class="flight-box" style="margin-top:0;">
       <h2 style="color:var(--primary); font-size:1.4rem;">✈️ Search &amp; Book Domestic &amp; International Flights</h2>
-      <p style="font-size:0.85rem; color:var(--muted);">Compare Live Airline Fares in INR (₹) &amp; Book Instantly | Makeway Trip B2B Desk: +91 92551 00104</p>
+      <p style="font-size:0.85rem; color:var(--muted);">Compare Live Airline Fares in INR (₹) &amp; Book Instantly | Makeway Trip B2B Desk: +91 92551 00104</p>    <!-- Train Ticket Booking Box -->
+    <div class="flight-box" id="trains" style="margin-top:2rem;">
+      <h2 style="color:var(--primary); font-size:1.4rem;">🚆 Book IRCTC Train Tickets (All India)</h2>
+      <p style="font-size:0.85rem; color:var(--muted);">Confirmed Seats, Tatkal &amp; Group Train Bookings | Makeway Trip Rail Desk: +91 92551 00104</p>
+      <div class="flight-grid">
+        <div class="field">
+          <label>From Station</label>
+          <input type="text" id="tFrom" placeholder="e.g. Hisar (HSR)" />
+        </div>
+        <div class="field">
+          <label>To Station</label>
+          <input type="text" id="tTo" placeholder="e.g. New Delhi (NDLS)" />
+        </div>
+        <div class="field">
+          <label>Journey Date</label>
+          <input type="date" id="tDate" />
+        </div>
+        <div class="field">
+          <label>Class &amp; Passengers</label>
+          <select id="tClass">
+            <option>Sleeper (SL) - 1 Passenger</option>
+            <option>3rd AC (3A) - 1 Passenger</option>
+            <option>2nd AC (2A) - 1 Passenger</option>
+            <option>Chair Car (CC) / 2S</option>
+            <option>Tatkal Quota</option>
+          </select>
+        </div>
+      </div>
+      <div class="card-actions" style="margin-top:1rem;">
+        <button class="btn btn-accent" onclick="bookTrainWA()">🚆 Send Train Inquiry on WhatsApp</button>
+        <a href="https://wa.me." target="_blank" class="btn btn-wa">WhatsApp Rail Desk</a>
+      </div>
+    </div>
+
       <div class="flight-grid">
         <div class="field">
           <label>Trip Type</label>
