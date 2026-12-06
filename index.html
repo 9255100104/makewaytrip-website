@@ -3,11 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Makeway Trip Hisar | Flights, Stays &amp; Tour Packages</title>
-  <meta name="description" content="Book affordable Manali &amp; Kasol tour packages from Hisar starting Rs. 4,999, B2B flight tickets, and hotel stays in Manali, Jibhi, Salasar Balaji &amp; Khatu Shyam Ji with Makeway Trip." />
-   
-  
- <style>
+  <title>Makeway Trip Hisar | Flights, Stays, Trains &amp; Tour Packages</title>
+  <meta name="description" content="Book affordable Manali &amp; Kasol tour packages from Hisar, B2B flight tickets, IRCTC trains, and hotel stays in Manali, Jibhi, Salasar Balaji &amp; Khatu Shyam Ji with Makeway Trip." />
+  <style>
     :root {
       --primary: #0f4c81;
       --accent: #f97316;
@@ -21,24 +19,11 @@
     body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     a { text-decoration: none; color: inherit; }
     header { background: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.06); position: sticky; top: 0; z-index: 100; flex-wrap: wrap; gap: 1rem; }
-    .brand { font-size: 1.4rem; font-weight: 800; color: var(--primary); }
+    .brand { font-size: 1.4rem; font-weight: 800; color: var(--primary); display: flex; align-items: center; gap: 10px; }
     .brand span { display: block; font-size: 0.7rem; letter-spacing: 2px; color: var(--accent); font-weight: 700; }
     nav { display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; font-weight: 600; font-size: 0.95rem; }
-    nav a:hover { color: va
-28
-29
-30
-31
-32
-33
-34
-35
-36
+    nav a:hover { color: var(--accent); }
     .hero { background: linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.55)), url('river-mountain.jpg') center/cover no-repeat, #0f4c81; color: #fff; padding: 5.5rem 5%; text-align: center; }
-
-
-
-  
     .hero .tag { font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase; color: #fed7aa; font-weight: 700; }
     .hero h1 { font-size: 2.5rem; margin: 0.5rem 0 1rem; line-height: 1.2; }
     .hero p { max-width: 650px; margin: 0 auto 1.5rem; color: #e2e8f0; }
@@ -54,24 +39,24 @@
     .section-head .sub { color: var(--accent); font-weight: 700; font-size: 0.8rem; letter-spacing: 1.5px; text-transform: uppercase; }
     .section-head h2 { font-size: 1.9rem; color: var(--primary); margin: 0.3rem 0; }
     .section-head p { color: var(--muted); }
-    .flight-box { background: #fff; padding: 1.2rem; border-radius: 14px; box-shadow: 0 10px 25px rgba(0,0,0,0.07); margin-top: -1.5rem; position: relative; z-index: 10; }
-    .flight-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.7rem; margin-top: 0.8rem; }
+    .flight-box { background: #fff; padding: 1.4rem; border-radius: 14px; box-shadow: 0 10px 25px rgba(0,0,0,0.07); position: relative; z-index: 10; }
+    .flight-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; margin-top: 1rem; }
     .field label { display: block; font-size: 0.75rem; font-weight: 700; color: var(--muted); margin-bottom: 0.2rem; }
-    .field input, .field select { width: 100%; padding: 0.55rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.85rem; }
-    .grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)) !important; gap: 1.5rem !important; align-items: start !important; }
-    .card { background: var(--card); border-radius: 14px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.06); display: block !important; max-width: 100% !important; margin: 0 !important; width: 100%; }
-    .card > img { width: 100% !important; height: 210px !important; object-fit: cover !important; background: #f8fafc !important; cursor: zoom-in; display: block; }
-    .card-body { padding: 1.4rem; display: block !important; }
+    .field input, .field select { width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.85rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; align-items: start; }
+    .card { background: var(--card); border-radius: 14px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.06); width: 100%; }
+    .card > img { width: 100%; height: 210px; object-fit: cover; background: #f8fafc; cursor: zoom-in; display: block; }
+    .card-body { padding: 1.4rem; }
     .loc { font-size: 0.75rem; font-weight: 800; color: var(--accent); letter-spacing: 1px; text-transform: uppercase; }
     .card h3 { font-size: 1.25rem; margin: 0.3rem 0 0.6rem; color: var(--primary); }
-    .card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 1rem !important; }
+    .card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 1rem; }
     .price { font-weight: 800; color: #0f172a; font-size: 1.05rem; margin-bottom: 1rem; }
     .card-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .card-actions .btn { padding: 0.55rem 0.9rem; font-size: 0.85rem; }
     .gallery-box { margin-top: 1.2rem; padding-top: 0.9rem; border-top: 1px solid #e2e8f0; }
     .gallery-title { font-size: 0.78rem; font-weight: 700; color: var(--muted); margin-bottom: 0.6rem; text-transform: uppercase; letter-spacing: 0.5px; }
-    .thumbs { display: flex !important; gap: 6px !important; overflow-x: auto !important; padding-bottom: 4px; }
-    .thumbs img { width: 58px !important; height: 48px !important; flex-shrink: 0 !important; object-fit: cover !important; border-radius: 6px; cursor: zoom-in; border: 2px solid transparent; transition: 0.2s; background: #f1f5f9; display: block; }
+    .thumbs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+    .thumbs img { width: 58px; height: 48px; flex-shrink: 0; object-fit: cover; border-radius: 6px; cursor: zoom-in; border: 2px solid transparent; transition: 0.2s; background: #f1f5f9; display: block; }
     .thumbs img:hover { border-color: var(--accent); transform: scale(1.05); }
     footer { background: #0f172a; color: #cbd5e1; padding: 3rem 5% 2rem; text-align: center; }
     footer h3 { color: #fff; font-size: 1.4rem; margin-bottom: 0.4rem; }
@@ -81,24 +66,23 @@
   </style>
 </head>
 <body>
+
   <!-- Full-Screen Image Zoom Modal -->
   <div id="imgZoomModal" onclick="this.style.display='none'" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.92); z-index:9999; align-items:center; justify-content:center; padding:1rem;">
     <button onclick="document.getElementById('imgZoomModal').style.display='none'" style="position:absolute; top:1.2rem; right:1.2rem; background:#fff; color:#0f172a; border:none; border-radius:50%; width:38px; height:38px; font-size:1.2rem; font-weight:900; cursor:pointer;">✕</button>
     <img id="zoomedImg" src="" alt="Zoomed View" style="max-width:95%; max-height:88vh; border-radius:10px; object-fit:contain; box-shadow:0 10px 30px rgba(0,0,0,0.5);" />
   </div>
 
+  <!-- Header -->
   <header>
-    <a href="#" class="brand" style="display:flex; align-items:center; gap:10px;">
-    
-      <div>
-        MAKEWAY TRIP <span>FLIGHTS &middot; STAYS &middot; TOURS</span>
-      </div>
+    <a href="#" class="brand">
+      <img src="logo.jpg" alt="Makeway Trip Logo" style="height:46px; width:46px; object-fit:contain; border-radius:8px;" />
+      <div>MAKEWAY TRIP <span>FLIGHTS &middot; STAYS &middot; TRAINS &middot; TOURS</span></div>
     </a>
-
     <nav>
-      <a href="#flights">Flights</a>
-      <a href="#worldwide-hotels">Worldwide Hotels</a>
       <a href="#stays">Stays</a>
+      <a href="#flights">Flights</a>
+      <a href="#trains">Trains</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -107,213 +91,55 @@
   <section class="hero">
     <div class="tag">YOUR JOURNEY, OUR WAY</div>
     <h1>Find Your Next Happy Place.</h1>
-    <p>Discover handpicked mountain stays, river-side retreats, and zero-fee flight deals across Manali, Jibhi, Salasar &amp; Khatu Shyam Ji.</p>
+    <p>Discover handpicked mountain stays, river-side retreats, IRCTC train tickets, and zero-fee flight deals across Manali, Jibhi, Salasar &amp; Khatu Shyam Ji.</p>
     <div class="hero-btns">
       <a href="#stays" class="btn btn-accent">🏔️ Explore Stays</a>
       <a href="#flights" class="btn btn-white">✈️ Book Flights</a>
- <a href="https://wa.me." target="_blank" class="btn btn-wa">💬 WhatsApp Us (+91 92551 00104)</a>
-
+      <a href="https://wa.me." target="_blank" class="btn btn-wa">💬 WhatsApp Us (+91 92551 00104)</a>
     </div>
     <div class="destinations-bar">MANALI &middot; JIBHI &middot; SALASAR &middot; KHATU SHYAM JI</div>
   </section>
 
   <!-- Featured Stays -->
   <section class="container" id="stays">
-   <div class="section-head"><div class="sub">STAY SOMEWHERE SPECIAL</div><h2>Featured Stays</h2></div>
-
+    <div class="section-head">
+      <div class="sub">STAY SOMEWHERE SPECIAL</div>
+      <h2>Featured Stays</h2>
+      <p>Choose a stay that makes the journey as memorable as the destination.</p>
+    </div>
 
     <div class="grid">
+      <!-- Hotel 1: Kothi Paradise -->
       <div class="card">
         <img src="kothi-paradise.jpg" alt="Hotel Kothi Paradise Manali" />
         <div class="card-body">
           <div class="loc">MANALI &middot; ROHTANG ROAD</div>
           <h3>Hotel Kothi Paradise</h3>
           <p>Enjoy a comfortable mountain stay at Hotel Kothi Paradise, located on Rohtang Road, Manali. Beautiful mountain views, cozy rooms and a peaceful atmosphere.</p>
-          <div class="price">&#127873; Special Offer Price &middot; Unlock Surprise Deal on WhatsApp (Includes Breakfast &amp; Dinner)</div>
+          <div class="price">🎁 Special Offer Price &middot; Unlock Surprise Deal on WhatsApp (Includes Breakfast &amp; Dinner)</div>
           <div class="card-actions">
-            <a href="https://rzp.io" target="_blank" class="btn btn-pay">&#128179; Book &amp; Pay Online</a>
+            <a href="https://wa.me." target="_blank" class="btn btn-pay">💳 Book &amp; Pay Online</a>
             <a href="https://wa.me." target="_blank" class="btn btn-wa">WhatsApp</a>
-            <a href="tel:+919255100104" class="btn btn-white" style="border:1px solid #cbd5e1;">&#128222; Call</a>
+            <a href="tel:+919255100104" class="btn btn-white" style="border:1px solid #cbd5e1;">📞 Call</a>
           </div>
           <div class="gallery-box">
             <div class="gallery-title">Room Gallery &amp; Menu (Tap photo to view big)</div>
             <div class="thumbs">
-              <img src="ROOM PIC KHOTHI 1.jpeg" alt="Kothi 1" />
-              <img src="ROOM PIC KHOTHI 3.jpeg" alt="Kothi 2" />
-              <img src="ROOM PIC KHOTI.jpeg" alt="Kothi 3" />
-              <img src="ROOM PIC KHOTHI.jpeg" alt="Kothi Room 4" />
+              <img src="ROOM%20PIC%20KHOTHI%201.jpeg" alt="Kothi 1" />
+              <img src="ROOM%20PIC%20KHOTHI%203.jpeg" alt="Kothi 2" />
+              <img src="ROOM%20PIC%20KHOTI.jpeg" alt="Kothi 3" />
+              <img src="ROOM%20PIC%20KHOTHI.jpeg" alt="Kothi Room 4" />
             </div>
           </div>
         </div>
       </div>
 
+      <!-- Hotel 2: Snow Range -->
       <div class="card">
         <img src="snow%20range%20new%20.jpg" alt="Hotel Snow Range Manali" />
         <div class="card-body">
           <div class="loc">MANALI &middot; BURWA VALLEY</div>
           <h3>Hotel Snow Range</h3>
           <p>A beautiful mountain stay in Burwa Valley, Manali, offering comfortable rooms, stunning snow-covered mountain views, and a peaceful atmosphere.</p>
-          <div class="price">&#8377;1,800 / Night</div>
+          <div class="price">₹1,800 / Night</div>
           <div class="card-actions">
-            <a href="https://rzp.io" target="_blank" class="btn btn-pay">&#128179; Book &amp; Pay Online</a>
-            <a href="https://wa.me." target="_blank" class="btn btn-wa">WhatsApp</a>
-            <a href="tel:+919255100104" class="btn btn-white" style="border:1px solid #cbd5e1;">&#128222; Call</a>
-          </div>
-          <div class="gallery-box">
-            <div class="gallery-title">Room Gallery (Tap photo to view big)</div>
-            <div class="thumbs">
-              <img src="snow-range-balcony-view.jpeg" alt="Snow Range 1" />
-              <img src="snow-range-balcony-2.jpeg" alt="Snow Range 2" />
-              <img src="snow-range-room.jpeg" alt="Snow Range 3" />
-              <img src="snow-range-room-2.jpeg" alt="Snow Range 4" />
-              <img src="snow-range-room-3.jpeg" alt="Snow Range 5" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-   <!-- Flights, Hotels & Trains Search Section -->
-  <section class="container" id="flights" style="padding-top:1rem;">
-    
-    <!-- 1. Flights Box -->
-    <div class="flight-box" style="margin-top:0;">
-      <h2 style="color:var(--primary); font-size:1.4rem;">✈️ Search &amp; Book Domestic &amp; International Flights</h2>
-      <p style="font-size:0.85rem; color:var(--muted);">Compare Live Airline Fares in INR (₹) &amp; Book Instantly | Makeway Trip B2B Desk: +91 92551 00104</p>
-      <div class="flight-grid">
-        <div class="field">
-          <label>Trip Type</label>
-          <select id="fType"><option>One-Way</option><option>Round-Trip</option></select>
-        </div>
-        <div class="field">
-          <label>Passengers &amp; Class</label>
-          <select id="fPax"><option>1 Adult (Economy)</option><option>2 Adults (Economy)</option><option>Family / Group</option></select>
-        </div>
-        <div class="field">
-          <label>From (City / Airport)</label>
-          <input type="text" id="fFrom" placeholder="e.g. Delhi (DEL)" />
-        </div>
-        <div class="field">
-          <label>To (City / Airport)</label>
-          <input type="text" id="fTo" placeholder="e.g. Mumbai (BOM)" />
-        </div>
-        <div class="field">
-          <label>Departure Date</label>
-          <input type="date" id="fDep" />
-        </div>
-        <div class="field">
-          <label>Return Date (Round-Trip)</label>
-          <input type="date" id="fRet" />
-        </div>
-      </div>
-      <div class="card-actions" style="margin-top:1rem;">
-        <button class="btn btn-accent" onclick="bookFlightWA()">🔍 Check Live Flight Rates on WhatsApp</button>
-        <a href="https://wa.me" target="_blank" class="btn btn-wa">WhatsApp B2B Desk</a>
-      </div>
-    </div>
-
-    <!-- 2. Hotels Box -->
-    <div class="flight-box" id="worldwide-hotels" style="margin-top:2rem;">
-      <h2 style="color:var(--primary); font-size:1.4rem;">🏨 Search &amp; Book Hotels Across India &amp; Worldwide</h2>
-      <p style="font-size:0.85rem; color:var(--muted);">Compare Live Hotel Rates in INR (₹) or Request B2B Desk Rates | +91 92551 00104</p>
-      <div class="flight-grid">
-        <div class="field" style="grid-column: span 2;">
-          <label>City, Area or Hotel Name</label>
-          <input type="text" id="hCity" placeholder="e.g. Manali, Goa, Dubai" />
-        </div>
-        <div class="field">
-          <label>Check-in Date</label>
-          <input type="date" id="hIn" />
-        </div>
-        <div class="field">
-          <label>Check-out Date</label>
-          <input type="date" id="hOut" />
-        </div>
-        <div class="field" style="grid-column: span 2;">
-          <label>Rooms &amp; Guests</label>
-          <select id="hGuests"><option>1 Room, 2 Adults</option><option>2 Rooms, 4 Adults</option><option>Family / Group</option></select>
-        </div>
-      </div>
-      <div class="card-actions" style="margin-top:1rem;">
-        <button class="btn btn-pay" onclick="bookHotelWA()">🔍 Check Live Hotel Rates on WhatsApp</button>
-        <a href="https://wa.me" target="_blank" class="btn btn-wa">WhatsApp B2B Hotel Desk</a>
-      </div>
-    </div>
-
-    <!-- 3. Train Ticket Box -->
-    <div class="flight-box" id="trains" style="margin-top:2rem;">
-      <h2 style="color:var(--primary); font-size:1.4rem;">🚆 Book IRCTC Train Tickets (All India)</h2>
-      <p style="font-size:0.85rem; color:var(--muted);">Confirmed Seats, Tatkal &amp; Group Train Bookings | Makeway Trip Rail Desk: +91 92551 00104</p>
-      <div class="flight-grid">
-        <div class="field">
-          <label>From Station</label>
-          <input type="text" id="tFrom" placeholder="e.g. Hisar (HSR)" />
-        </div>
-        <div class="field">
-          <label>To Station</label>
-          <input type="text" id="tTo" placeholder="e.g. New Delhi (NDLS)" />
-        </div>
-        <div class="field">
-          <label>Journey Date</label>
-          <input type="date" id="tDate" />
-        </div>
-        <div class="field">
-          <label>Class &amp; Passengers</label>
-          <select id="tClass">
-            <option>Sleeper (SL) - 1 Passenger</option>
-            <option>3rd AC (3A) - 1 Passenger</option>
-            <option>2nd AC (2A) - 1 Passenger</option>
-            <option>Chair Car (CC) / 2S</option>
-            <option>Tatkal Quota</option>
-          </select>
-        </div>
-      </div>
-      <div class="card-actions" style="margin-top:1rem;">
-        <button class="btn btn-accent" onclick="bookTrainWA()">🚆 Send Train Inquiry on WhatsApp</button>
-        <a href="https://wa.me." target="_blank" class="btn btn-wa">WhatsApp Rail Desk</a>
-      </div>
-    </div>
-
-  </section>
-
-  <!-- Footer -->
-  <footer id="contact">
-    <h3>MAKEWAY TRIP</h3>
-    <p>Flights &middot; Stays &middot; Trains &middot; Tour Packages</p>
-    <p>👤 <strong>Dinesh Kumar</strong> | 📍 Hisar, Haryana, India | 📞 <a href="tel:+919255100104" style="color:#38bdf8;">+91 92551 00104</a></p>
-    <div class="footer-links">
-      <a href="#stays">Featured Stays</a>
-      <a href="#flights">Flights</a>
-      <a href="#trains">Trains</a>
-      <a href="https://instagram.com" target="_blank">Instagram (@makewaytrip.in)</a>
-      <a href="https://wa.me" target="_blank">WhatsApp</a>
-    </div>
-    <p style="margin-top:1rem; font-size:0.8rem; color:#64748b;">&copy; 2026 Makeway Trip. All Rights Reserved.</p>
-  </footer>
-
-  <!-- All Working Scripts -->
-  <script>
-    document.querySelectorAll('.card > img, .thumbs img').forEach(function(img) {
-      img.style.cursor = 'zoom-in';
-      img.onclick = function() {
-        document.getElementById('zoomedImg').src = this.src;
-        document.getElementById('imgZoomModal').style.display = 'flex';
-      };
-    });
-
-    function bookFlightWA() {
-      var msg = "Hello Makeway Trip! Flight Inquiry:%0A• Type: " + document.getElementById('fType').value + "%0A• From: " + document.getElementById('fFrom').value + "%0A• To: " + document.getElementById('fTo').value + "%0A• Departure: " + document.getElementById('fDep').value + "%0A• Return: " + document.getElementById('fRet').value + "%0A• Passengers: " + document.getElementById('fPax').value;
-      window.open("https://wa.me" + msg, "_blank");
-    }
-
-    function bookHotelWA() {
-      var msg = "Hello Makeway Trip! Hotel Inquiry:%0A• Destination: " + document.getElementById('hCity').value + "%0A• Check-in: " + document.getElementById('hIn').value + "%0A• Check-out: " + document.getElementById('hOut').value + "%0A• Guests: " + document.getElementById('hGuests').value;
-      window.open("https://wa.me" + msg, "_blank");
-    }
-
-    function bookTrainWA() {
-      var msg = "Hello Makeway Trip! Train Ticket Inquiry:%0A• From: " + document.getElementById('tFrom').value + "%0A• To: " + document.getElementById('tTo').value + "%0A• Date: " + document.getElementById('tDate').value + "%0A• Class: " + document.getElementById('tClass').value;
-      window.open("https://wa.me" + msg, "_blank");
-    }
-  </script>
-</body>
-</html>
