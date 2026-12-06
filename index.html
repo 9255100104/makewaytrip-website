@@ -169,6 +169,45 @@
 
     <!-- Hotel Search -->
     <div class="search-card">
+    <!-- Hotel Search -->
+    <div class="search-card">
       <h3>🏨 Hotels Across India & Worldwide</h3>
       <small>Compare Live INR (₹) Rates or Unlock Desk Deals</small>
       <div class="form-grid">
+        <div class="form-group full">
+          <label>City, Area or Hotel Name</label>
+          <input type="text" id="hotelCity" placeholder="e.g. Manali, Goa, Dubai" />
+        </div>
+        <div class="form-group">
+          <label>Check-in Date</label>
+          <input type="date" id="hotelIn" />
+        </div>
+        <div class="form-group">
+          <label>Check-out Date</label>
+          <input type="date" id="hotelOut" />
+        </div>
+        <div class="form-group full">
+          <label>Rooms & Guests</label>
+          <select id="hotelGuests">
+            <option>1 Room, 2 Adults</option>
+            <option>1 Room, 1 Adult</option>
+            <option>2 Rooms, 4 Adults</option>
+            <option>Family / Group</option>
+          </select>
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="btn btn-primary" onclick="sendHotelWhatsApp()">🔍 Check Live Hotel Rates on WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Stays -->
+  <section class="section" id="stays">
+    <div class="section-header">
+      <span>STAY SOMEWHERE SPECIAL</span>
+      <h2>Featured Handpicked Stays</h2>
+      <p>Tap any small photo below a hotel to view full screen · Direct rates with zero hidden fees</p>
+    </div>
+
+    <div class="stays-grid">
