@@ -429,5 +429,17 @@
       </div>
     </div>
   </div>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      document.querySelectorAll('.card > img, .thumbs img').forEach(function(img) {
+        img.style.cursor = 'zoom-in';
+        img.onclick = function() {
+          document.getElementById('zoomedImg').src = this.src;
+          document.getElementById('imgZoomModal').style.display = 'flex';
+        };
+      });
+    });
+  </script>
+</body>
 
 
