@@ -344,7 +344,11 @@
     <p style="margin-top:1rem; font-size:0.8rem; color:#64748b;">&copy; 2026 Makeway Trip. All Rights Reserved.</p>
   </footer>
 
-  <!-- Zoom & Search Scripts -->
+  <!-- Zoom & Search Scripts -->    function bookTrainWA() {
+      var msg = "Hello Makeway Trip! Train Ticket Inquiry:%0A• From: " + document.getElementById('tFrom').value + "%0A• To: " + document.getElementById('tTo').value + "%0A• Date: " + document.getElementById('tDate').value + "%0A• Class: " + document.getElementById('tClass').value;
+      window.open("https://wa.me" + msg, "_blank");
+    }
+
   <script>
     document.querySelectorAll('.card > img, .thumbs img').forEach(function(img) {
       img.style.cursor = 'zoom-in';
