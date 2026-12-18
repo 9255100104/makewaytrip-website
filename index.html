@@ -25,7 +25,45 @@
     },
     "priceRange": "₹1000 - ₹15000"
   }
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').classList.add('active');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+    }
+    function toggleReturnDate() {
+      var isRound = document.querySelector('input[name="tripType"]:checked').value === 'Round-Trip';
+      document.getElementById('returnField').style.display = isRound ? 'block' : 'none';
+    }
+    function sendFlightEnquiry() {
+      var type = document.querySelector('input[name="tripType"]:checked').value;
+      var from = document.getElementById('flightFrom').value || 'Not specified';
+      var to = document.getElementById('flightTo').value || 'Not specified';
+      var depart = document.getElementById('flightDepart').value || 'Not specified';
+      var ret = document.getElementById('flightReturn').value || 'N/A';
+      var pax = document.getElementById('flightPax').value;
+      var msg = "Hi Makeway Trip! Flight Enquiry:\nTrip: " + type + "\nFrom: " + from + "\nTo: " + to + "\nDepart: " + depart + (type === 'Round-Trip' ? "\nReturn: " + ret : "") + "\nPassengers: " + pax;
+      window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank");
+    }
+    function sendHotelEnquiry() {
+      var city = document.getElementById('hotelCity').value || 'Not specified';
+      var checkIn = document.getElementById('hotelCheckIn').value || 'Not specified';
+      var checkOut = document.getElementById('hotelCheckOut').value || 'Not specified';
+      var guests = document.getElementById('hotelGuests').value;
+      var msg = "Hi Makeway Trip! Hotel Enquiry:\nCity/Hotel: " + city + "\nCheck-in: " + checkIn + "\nCheck-out: " + checkOut + "\nGuests: " + guests;
+      window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank");
+    }
+
+    // Fix all WhatsApp buttons across the entire page automatically
+    document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+      link.href = "https://whatsapp.com" + encodeURIComponent("Hi Makeway Trip! I want to enquire about a booking.");
+    });
   </script>
+</body>
+</html>
+
 
   <style>
     :root {
