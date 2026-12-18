@@ -153,4 +153,187 @@
     <div class="flight-box">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.8rem;">
         <div>
-          <h2 style="color:var(--primary); font-size:1.35rem;">✈️ Search &amp; Book Domestic &amp; International Flights</h2>
+          <h2 style="color:var(--primary); font-size:1.35rem;">✈️ Search &amp; Book Domestic &amp; International Flights</h2>          <p style="color:var(--muted); font-size:0.88rem;">Compare Live Airline Fares in INR (₹) &amp; Book Instantly | B2B Desk: <strong>+91 92551 00104</strong></p>
+        </div>
+        <div style="display:flex; gap:1rem; background:#f1f5f9; padding:0.45rem 0.9rem; border-radius:8px; font-size:0.88rem; font-weight:700; color:var(--primary);">
+          <label style="cursor:pointer; display:flex; align-items:center; gap:0.3rem;">
+            <input type="radio" name="tripType" value="One-Way" checked onchange="toggleReturnDate()" /> One-Way
+          </label>
+          <label style="cursor:pointer; display:flex; align-items:center; gap:0.3rem;">
+            <input type="radio" name="tripType" value="Round-Trip" onchange="toggleReturnDate()" /> Round-Trip
+          </label>
+        </div>
+      </div>
+
+      <datalist id="airportList">
+        <option value="Delhi (DEL)"></option>
+        <option value="Chandigarh (IXC)"></option>
+        <option value="Jaipur (JAI)"></option>
+        <option value="Mumbai (BOM)"></option>
+        <option value="Bengaluru (BLR)"></option>
+        <option value="Goa (GOI)"></option>
+        <option value="Dubai (DXB)"></option>
+        <option value="Bangkok (BKK)"></option>
+      </datalist>
+
+      <div class="flight-grid">
+        <div class="field">
+          <label>From</label>
+          <input type="text" id="flightFrom" list="airportList" placeholder="e.g. Delhi (DEL)" />
+        </div>
+        <div class="field">
+          <label>To</label>
+          <input type="text" id="flightTo" list="airportList" placeholder="e.g. Mumbai (BOM)" />
+        </div>
+        <div class="field">
+          <label>Departure Date</label>
+          <input type="date" id="flightDepart" />
+        </div>
+        <div class="field" id="returnField" style="display:none;">
+          <label>Return Date</label>
+          <input type="date" id="flightReturn" />
+        </div>
+        <div class="field">
+          <label>Passengers</label>
+          <select id="flightPax">
+            <option>1 Adult</option>
+            <option>2 Adults</option>
+            <option>Family / Group</option>
+          </select>
+        </div>
+      </div>
+
+      <div style="margin-top:1.3rem; display:flex; flex-wrap:wrap; gap:0.8rem; align-items:center;">
+        <a href="https://kiwi.com" target="_blank" rel="noopener" class="btn btn-accent">🔍 Check Live Flight Rates in INR (₹)</a>
+        <button onclick="sendFlightEnquiry()" class="btn btn-wa">💬 Book on WhatsApp (Zero Fee)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Worldwide Hotel Search Section -->
+  <div class="container" id="worldwide-hotels" style="padding-top:0;">
+    <div class="flight-box" style="margin-top:0;">
+      <div style="margin-bottom:1rem;">
+        <h2 style="color:var(--primary); font-size:1.35rem;">🏨 Search &amp; Book Hotels Across India &amp; Worldwide</h2>
+        <p style="color:var(--muted); font-size:0.88rem;">Compare Live Hotel Rates in INR (₹) or Request B2B Desk Rates | <strong>+91 92551 00104</strong></p>
+      </div>
+      <div class="flight-grid">
+        <div class="field">
+          <label>City, Area or Hotel Name</label>
+          <input type="text" id="hotelCity" placeholder="e.g. Manali, Goa, Dubai" />
+        </div>
+        <div class="field">
+          <label>Check-in Date</label>
+          <input type="date" id="hotelCheckIn" />
+        </div>
+        <div class="field">
+          <label>Check-out Date</label>
+          <input type="date" id="hotelCheckOut" />
+        </div>
+        <div class="field">
+          <label>Rooms &amp; Guests</label>
+          <select id="hotelGuests">
+            <option>1 Room, 2 Adults</option>
+            <option>1 Room, 1 Adult</option>
+            <option>2 Rooms, 4 Adults</option>
+            <option>Family / Group</option>
+          </select>
+        </div>
+      </div>
+      <div style="margin-top:1.3rem; display:flex; flex-wrap:wrap; gap:0.8rem; align-items:center;">
+        <a href="https://tpo.mx" target="_blank" rel="noopener" class="btn btn-accent">🔍 Check Live Hotel Rates in INR (₹)</a>
+        <button onclick="sendHotelEnquiry()" class="btn btn-wa">💬 WhatsApp B2B Hotel Desk</button>
+        <a href="https://rzp.io" target="_blank" rel="noopener" class="btn btn-pay">💳 Pay Online</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured Stays -->
+  <section class="container" id="stays">
+    <div class="section-head">
+      <div class="sub">STAY SOMEWHERE SPECIAL</div>
+      <h2>Featured Stays</h2>
+      <p>Choose a stay that makes the journey as memorable as the destination.</p>
+    </div>
+
+    <div class="grid">
+      <!-- Hotel 1: Kothi Paradise -->
+      <div class="card">
+        <img src="kothi-paradise.jpg" alt="Hotel Kothi Paradise Manali" onclick="openLightbox(this.src)" />
+        <div class="card-body">
+          <div class="loc">MANALI &middot; ROHTANG ROAD</div>
+          <h3>Hotel Kothi Paradise</h3>
+          <p>Enjoy a comfortable mountain stay at Hotel Kothi Paradise, located on Rohtang Road, Manali. Beautiful mountain views, cozy rooms and a peaceful atmosphere.</p>
+          <div class="price">🎁 Special Offer Price &middot; Unlock Surprise Deal on WhatsApp (Includes Breakfast &amp; Dinner)</div>
+          <div class="card-actions">
+            <a href="https://rzp.io" target="_blank" rel="noopener" class="btn btn-pay">💳 Book &amp; Pay</a>
+            <a href="https://wa.me." target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp</a>
+            <a href="tel:+919255100104" class="btn btn-white" style="border:1px solid #cbd5e1;">📞 Call</a>
+          </div>
+          <div class="gallery-box">
+            <div class="gallery-title">Room Gallery &amp; Menu (Tap photo to zoom)</div>
+            <div class="thumbs">
+              <img src="ROOM PIC KHOTHI 1.jpeg" alt="Kothi 1" onclick="openLightbox(this.src)" />
+              <img src="ROOM PIC KHOTHI 3.jpeg" alt="Kothi 2" onclick="openLightbox(this.src)" />
+              <img src="ROOM PIC KHOTI.jpeg" alt="Kothi 3" onclick="openLightbox(this.src)" />
+              <img src="ROOM PIC KHOTHI.jpeg" alt="Kothi Room 4" onclick="openLightbox(this.src)" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotel 2: Snow Range (Price Removed) -->
+      <div class="card">
+        <img src="snow%20range%20new%20.jpg" alt="Hotel Snow Range Manali" onclick="openLightbox(this.src)" />
+        <div class="card-body">
+          <div class="loc">MANALI &middot; BURWA VALLEY</div>
+          <h3>Hotel Snow Range</h3>
+          <p>A beautiful mountain stay in Burwa Valley, Manali, offering comfortable rooms, stunning snow-covered mountain views, and a peaceful atmosphere.</p>
+          <div class="price">🎁 Special Offer Price &middot; Ask Best Deal on WhatsApp</div>
+          <div class="card-actions">
+            <a href="https://rzp.io" target="_blank" rel="noopener" class="btn btn-pay">💳 Book &amp; Pay</a>
+            <a href="https://wa.me." target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp</a>
+            <a href="tel:+919255100104" class="btn btn-white" style="border:1px solid #cbd5e1;">📞 Call</a>
+          </div>
+          <div class="gallery-box">
+            <div class="gallery-title">Room Gallery (Tap photo to zoom)</div>
+            <div class="thumbs">
+              <img src="snow-range-balcony-view.jpeg" alt="Snow Range 1" onclick="openLightbox(this.src)" />
+              <img src="snow-range-balcony-2.jpeg" alt="Snow Range 2" onclick="openLightbox(this.src)" />
+              <img src="snow-range-room.jpeg" alt="Snow Range 3" onclick="openLightbox(this.src)" />
+              <img src="snow-range-room-2.jpeg" alt="Snow Range 4" onclick="openLightbox(this.src)" />
+              <img src="snow-range-room-3.jpeg" alt="Snow Range 5" onclick="openLightbox(this.src)" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotel 3: The Lost Escape -->
+      <div class="card">
+        <img src="the-lost-escape-main.jpg" alt="The Lost Escape Jibhi" onclick="openLightbox(this.src)" />
+        <div class="card-body">
+          <div class="loc">JIBHI &middot; VILLAGE DALICHA</div>
+          <h3>The Lost Escape</h3>
+          <p>Village Dalicha, Kotla Dhar, Jibhi. Surrounded by pine forests and mountain views. Stay only; meals not included.</p>
+          <div class="price">₹2,800 / Night &middot; Stay Only</div>
+          <div class="card-actions">
+            <a href="https://rzp.io" target="_blank" rel="noopener" class="btn btn-pay">💳 Book &amp; Pay</a>
+            <a href="https://wa.me." target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp</a>
+            <a href="tel:+919255100104" class="btn btn-white" style="border:1px solid #cbd5e1;">📞 Call</a>
+          </div>
+          <div class="gallery-box">
+            <div class="gallery-title">Photo Gallery (Tap photo to zoom)</div>
+            <div class="thumbs">
+              <img src="IMG-20261102-WA0001.jpg" alt="Jibhi 1" onclick="openLightbox(this.src)" />
+              <img src="IMG-20261102-WA0003.jpg" alt="Jibhi 2" onclick="openLightbox(this.src)" />
+              <img src="IMG-20261102-WA0004.jpg" alt="Jibhi 3" onclick="openLightbox(this.src)" />
+              <img src="IMG-20261102-WA0006.jpg" alt="Jibhi 4" onclick="openLightbox(this.src)" />
+              <img src="IMG-20261102-WA0007.jpg" alt="Jibhi 5" onclick="openLightbox(this.src)" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotel 4: Hotel Sanjivani -->
+      <div class="card">
+
