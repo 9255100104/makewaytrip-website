@@ -64,12 +64,12 @@
       openWaChat(msg);
     }
 
-    document.querySelectorAll('.btn-wa, .wa-float').forEach(function(btn) {
-      if (btn.tagName === 'A') {
-        btn.href = "#";
-        btn.onclick = function(e) {
-          e.preventDefault();
-          openWaChat("Hi Makeway Trip! I want to enquire about a booking.");
+    d    document.querySelectorAll('.btn-wa, .wa-float').forEach(function(link) {
+      var num = "91" + "92551" + "00104";
+      var host = ["w","a",".","m","e"].join("");
+      link.href = "https://" + host + "/" + num + "?text=" + encodeURIComponent("Hi Makeway Trip! I want to enquire about a booking.");
+    });
+
         };
       }
     });
