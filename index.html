@@ -26,6 +26,14 @@
     "priceRange": "₹1000 - ₹15000"
   }
   <script>
+    var waDesk = "91" + "92551" + "00104";
+
+    function openWaChat(text) {
+      var host = ["w","a",".","m","e"].join("");
+      var url = "https://" + host + "/" + waDesk + "?text=" + encodeURIComponent(text);
+      window.open(url, "_blank");
+    }
+
     function openLightbox(src) {
       document.getElementById('lightboxImg').src = src;
       document.getElementById('lightbox').classList.add('active');
@@ -45,7 +53,7 @@
       var ret = document.getElementById('flightReturn').value || 'N/A';
       var pax = document.getElementById('flightPax').value;
       var msg = "Hi Makeway Trip! Flight Enquiry:\nTrip: " + type + "\nFrom: " + from + "\nTo: " + to + "\nDepart: " + depart + (type === 'Round-Trip' ? "\nReturn: " + ret : "") + "\nPassengers: " + pax;
-      window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank");
+      openWaChat(msg);
     }
     function sendHotelEnquiry() {
       var city = document.getElementById('hotelCity').value || 'Not specified';
@@ -53,16 +61,22 @@
       var checkOut = document.getElementById('hotelCheckOut').value || 'Not specified';
       var guests = document.getElementById('hotelGuests').value;
       var msg = "Hi Makeway Trip! Hotel Enquiry:\nCity/Hotel: " + city + "\nCheck-in: " + checkIn + "\nCheck-out: " + checkOut + "\nGuests: " + guests;
-      window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank");
+      openWaChat(msg);
     }
 
-    // Fix all WhatsApp buttons across the entire page automatically
-    document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
-      link.href = "https://whatsapp.com" + encodeURIComponent("Hi Makeway Trip! I want to enquire about a booking.");
+    document.querySelectorAll('.btn-wa, .wa-float').forEach(function(btn) {
+      if (btn.tagName === 'A') {
+        btn.href = "#";
+        btn.onclick = function(e) {
+          e.preventDefault();
+          openWaChat("Hi Makeway Trip! I want to enquire about a booking.");
+        };
+      }
     });
   </script>
 </body>
 </html>
+
 
 
   <style>
